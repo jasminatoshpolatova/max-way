@@ -1,0 +1,514 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    box-sizing: border-box;
+    /* padding: 30px; */
+}
+.figma1{
+    display: flex;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 30px;
+}
+.way1{
+    width: 30%;
+}
+nav a{
+    width: 35%;
+    text-decoration: none;
+    text-align: center;
+    margin-right: 40px;
+    color: #000000;
+    font-size: 18px;
+}
+.way3{
+    display: flex;
+    width: 40%;
+    height: 740px;
+    background-color: #800A7A;
+    color: #fff;
+    position: absolute;
+    left: 60%;
+    top: -5px;
+    z-index: -1;
+}
+.way3 i{
+    color: #f8d94c;
+    margin: 10px;
+}
+.phone{
+    display: flex;
+    margin: 15px 30px 0 0;
+}
+.pan a{
+    text-decoration: none;
+    color: #fff;
+    display: flex;
+}
+.pan1{
+    font-size: 12px;
+}
+.pan2{
+    font-size: 24px;
+    font-weight: 800;
+}
+.lock{
+    display: flex;
+    margin-top: 15px;
+}
+
+.figma2{
+    display: flex;
+    margin: 30px 20px;
+}
+.pit1{
+    width: 400px;
+    margin: 50px 0 30px 20px;
+}
+.pit1 h2{
+    font-size: 80px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+.pit1 h2:hover{
+    font-size: 80px;
+    font-weight: 900;
+    margin-bottom: 20px;
+    color: #800A7A;
+}
+.pit1 p{
+    font-size: 18px;
+}
+.pit1 p:hover{
+    font-size: 18px;
+    color: #800A7A;
+}
+.yang{
+    display: flex;
+    margin: 40px 0;
+}
+.yang img{
+    margin-right: 50px;
+}
+.pit2{
+    margin: 0 0 30px 50px;
+}
+
+.figma3{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px 30px 100px;
+}
+button{
+    font-size: 20px;
+    padding: 7px;
+    width: 130px;
+    border-radius: 20px;
+    border: none;
+}
+button:hover{
+    font-size: 20px;
+    padding: 7px;
+    width: 130px;
+    border-radius: 20px;
+    background-color: #F1B301;
+    color: #fff;
+    border: none;
+}
+.filtr p{
+    display: inline;
+}
+
+.figma4{
+    margin: 50px 100px;
+}
+.figma4 h3{
+    font-size: 52px;
+    font-weight: 700;
+}
+.olov{
+    position: relative;
+    top: 35px;
+    left: 20px;
+    box-shadow: 1px 0px 34px 6px rgba(230,27,27,0.75);
+    background-color: rgba(253, 156, 156, 0.75);
+}
+.pitsa1{
+    margin: 20px 30px;
+    width: 500px;
+    padding: 15px;
+    border: 1px solid #ebe7e7;
+    border-radius: 10px;
+}
+.pitsa1:hover{
+    margin: 20px 30px;
+    width: 500px;
+    padding: 15px;
+    border: 1px solid #ebe7e7;
+    border-radius: 10px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+.mexi{
+    margin-left: 30px;
+}
+.gavaya{
+    display: flex;
+}
+.gava{
+    display: flex;
+    margin-bottom: 15px;
+}
+.gava h4{
+    font-size: 24px;
+}
+.mexi span{
+    display: inline-block;
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 30px;
+}
+.fa-circle-plus{
+    font-size: 35px;
+    margin-left: 25px;
+    color: #F1B301;
+}
+.mexica1{
+    display: flex;
+    width: 100%;
+}
+.mexi p{
+    color: #b1afaf;
+}
+.mexica2{
+    margin-right: 30px;
+}
+
+.figma5{
+    height: 450px;
+    border: 1px solid #000000;
+    display: flex;
+    align-items: baseline;
+    padding: 50px 0 50px 100px;
+    background-color: #800A7A;
+    color: #fff;
+}
+.figma5 img{
+    width: 200px;
+}
+.mobil1{
+    width: 45%;
+}
+.mobil1 h3{
+    font-size: 70px;
+}
+.path{
+    display: flex;
+    margin-top: 50px;
+}
+.google p{
+    display: inline;
+}
+.google{
+    width: 170px;
+    border: 0.1px solid #aa7bb6;
+    border-radius: 30px;
+    padding: 10px;
+    margin-right: 15px;
+}
+.path i{
+    font-size: 23px;
+}
+.playe{
+    font-size: 20px;
+}
+.playe span{
+    color: #b298b9;
+}
+.stare{
+    font-size: 20px;
+    color: #b298b9;
+}
+.mobil2 img{
+    position: absolute;
+    right: 0;
+}
+
+.figma6{
+    display: flex;
+    margin: 100px 0;
+}
+.figma6 img{
+    margin-left: 30px;
+    width: 50px;
+    height: 50px;
+}
+.asosiy{
+    margin-left: 100px;
+}
+.asosiy a{
+    text-decoration: none;
+    color: #000000;
+}
+.asosiy ul{
+    list-style: none;
+}
+.asosiy li{
+    margin-bottom: 5px;
+}
+.asosiy h3{
+    color: rgba(17, 100, 17, 0.959);
+    margin-bottom: 15px;
+}
+.aloqa{
+    width: 25%;
+    margin-left: 450px;
+}
+.aloqa h3{
+    margin-bottom: 20px;
+}
+.aloqa a{
+    text-decoration: none;
+    font-size: 25px;
+    color: #222124;
+}
+.aloqa p{
+    font-weight: 400;
+    font-size: 14px;
+    margin: 10px 0;
+    color: #545455;
+}
+
+.figma7{
+    margin: 30px;
+    display: flex;
+}
+.figma7 p{
+    font-size: 14px;
+    color: #545455;
+}
+.youtobe{
+    margin-left: 900px;
+}
+.youtobe a{
+    color: #3b3b3b;
+    margin-left: 15px;
+}
+.fa-youtube:hover{
+    color: #fa450e;
+}
+.fa-facebook:hover{
+    color: #3f50f0;
+}
+.fa-instagram:hover{
+    color: #d32e49;
+}
+.fa-telegram:hover{
+    color: #3f50f0;
+}
+.fa-tiktok:hover{
+    color: #000000;
+}
+.hamburger{
+    display: none;
+}
+
+
+
+@media screen and (max-width: 1200px) {
+   .pit2 {
+        margin: 0 0 30px -35px;
+    } 
+    .figma4 {
+        margin: 50px 10px;
+    }
+    .mexica2 {
+        margin-right: 0px;
+    }
+    .figma5{
+        padding: 50px 30px;
+    }
+    .mobil1 {
+        width: 100%;
+        text-align: center;
+    }
+    .path{
+        margin-left: 358px;
+    }
+    .aloqa{
+        margin-left: 295px;
+    }
+    .youtobe {
+        margin-left: 820px;
+    }
+}
+
+
+@media screen and (max-width: 992px) {
+    .mexica1{
+        flex-direction: column;
+        grid-template-columns: repeat(1,1fr);
+    }
+    .figma4{
+        margin: 50px 160px;
+    }  
+    .way1 {
+        width: 15%;
+    }
+    .way3{
+        width: 40%;
+    }
+    .pit2 {
+        margin: 0px 0 30px -93px;
+    }
+    .yang {
+        display: flex;
+        margin: 57px 0;
+    }
+    .yang img {
+        margin-right: 17px;
+        width: 217px;
+    }
+    .pit2 img{
+        width: 100%;
+    }
+    .path {
+        margin-left: 252px;
+    }
+    .aloqa {
+        margin-left: 147px;
+    }
+    .youtobe {
+        margin-left: 610px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .mexica1{
+        flex-direction: column;
+        grid-template-columns: repeat(1,1fr);
+    }
+    .figma4{
+        margin: 20px 60px;
+    }
+    .way2 , .phone , .lock{
+        display: none;
+    }
+    .way3{
+        height: 613px;
+    }
+    .hamburger{
+        display: block;
+        margin-left: 577px;
+        font-size: 40px;
+        color: #545455;
+    }
+    .pit1 {
+        margin: 50px 0 30px 20px;
+    }
+    .pit1 h2 {
+        font-size: 51px;
+    }
+    .pit2 {
+        margin: -17px 0 30px -93px;
+    }
+    .yang{
+        margin: 0;
+    }
+    .yang img {
+        margin-top: 125px;
+        width: 180px;
+    }
+    .path {
+        margin-left: 159px;
+    }
+    .asosiy {
+        margin-left: 82px;
+    }
+    .aloqa {
+        width: 30%;
+        margin-left: 40px;
+    }
+    .youtobe {
+        margin-left: 395px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    @media screen and (max-width: 576px) {
+    .mexica1{
+        flex-direction: column;
+        grid-template-columns: repeat(1,1fr);
+    }
+    .figma4{
+        margin: 0;
+    }
+    .hamburger{
+        margin-left: 415px;
+    }
+    .yang{
+        margin: 0;
+    }
+    .figma1{
+        position: relative;
+        z-index: -1;
+        background-color: #a627a0;
+        color: #fff;
+    }
+    .way2{
+        display: none;
+    }
+    .way3{
+        background-color: #a627a0;
+        width: auto;
+        height: auto;
+        left: 50%;
+    }
+    .phone{
+        margin: 15px 10px 0 0;
+    }
+    .pit1{
+        margin-top: 400px;
+        align-items: center;
+    }
+    .pit1 h2{
+        text-align: center;
+    }
+    .pit1 p{
+        text-align: center;
+    }
+    .pit2 img{
+        position: absolute;
+        right: 12px;
+        width: 528px;
+    }
+    .aloqa{
+        width: auto;
+        margin-left: 0;
+    }
+    .youtobe{
+        margin-left: 215px;
+    }
+    .mobil1{
+        width: 90%;
+    }
+    .mobil1 h3{
+        width: auto;
+        font-size: 50px;
+        text-align: center;
+    }
+    .mobil2 img{
+        width: 0px;
+    }
+    .figma5{
+        height: 340px;
+    }
+    .figma3{
+        overflow-y: auto;
+    }
+    .figma3 button{
+        margin: 0 15px;
+    }
+}
+}
